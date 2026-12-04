@@ -5,16 +5,20 @@ LBF-OS64 BITS — Sistema Operacional Construído do Zero
 Arquitetura x86-64 | Kernel C + Assembly | FAT32 | Runtime Nativo | SDK 7.7
 <p align="center"> <strong>Tecnologia construída por dentro, com transparência, controle e liberdade para desenvolver.</strong> </p>
 <p align="center"> <img src="https://img.shields.io/badge/Architecture-x86__64-blue?style=for-the-badge" /> <img src="https://img.shields.io/badge/Kernel-C%20%2B%20Assembly-orange?style=for-the-badge" /> <img src="https://img.shields.io/badge/Filesystem-FAT32-green?style=for-the-badge" /> <img src="https://img.shields.io/badge/SDK-Runtime%207.7-red?style=for-the-badge" /> <img src="https://img.shields.io/badge/Games-6-purple?style=for-the-badge" /> <img src="https://img.shields.io/badge/Status-In%20Development-yellow?style=for-the-badge" /> </p>
+
 ________________________________________
+
 📖 Sobre o projeto
 O LBF-OS64 BITS é um sistema operacional desenvolvido do zero para arquitetura x86-64, utilizando C e Assembly, com kernel próprio, gerenciamento de memória, sistema de arquivos FAT32, interface gráfica, aplicações nativas e ferramentas independentes.
 O projeto tem como objetivo construir uma plataforma segura, confiável, eficiente e transparente, na qual desenvolvedores possam compreender e controlar a tecnologia utilizada.
 A arquitetura foi organizada para favorecer a modularidade, a independência tecnológica, a manutenção e a evolução contínua do sistema.
 Um dos principais diferenciais está no desenvolvimento de software: através do Runtime e do SDK, aplicações podem ser construídas utilizando componentes prontos, reduzindo a complexidade e facilitando o desenvolvimento.
+
 A proposta é permitir que qualquer pessoa, inclusive com o auxílio de Inteligência Artificial, consiga desenvolver novos softwares para o LBF-OS64 de maneira mais simples, rápida e organizada.
 🚀 Principais novidades desta versão
 Esta atualização representa uma evolução importante na estrutura do sistema, especialmente no Explorer, no SDK e nas ferramentas de diagnóstico.
 Componente	Evolução
+
 🖥️ Explorer	Nova organização da área de trabalho e acesso aos aplicativos
 🔴 Runtime 7.7	SDK atualizado com componentes refeitos
 ⏱️ Timer Lab v1.3	Diagnóstico de temporização, jitter e precisão
@@ -25,9 +29,11 @@ Componente	Evolução
 🗄️ Runtime_Banco	Ferramentas nativas de banco de dados
 ⚙️ Kernel	Correções nas syscalls e no driver FAT32
 🖥️ Novo Explorer
+
 O Explorer é a interface central do LBF-OS64 BITS. É através dele que o usuário acessa os aplicativos, ferramentas administrativas e jogos.
 A nova organização amplia a integração entre as aplicações e facilita a utilização dos recursos do sistema.
 Aplicativos e ferramentas disponíveis
+
 •	Gerenciador de Arquivos.
 •	Terminal OS.
 •	Gerenciador de Tarefas.
@@ -37,11 +43,14 @@ Aplicativos e ferramentas disponíveis
 •	Monitor Serial UART.
 •	Diagnóstico de Timer.
 •	Jogos nativos.
+
 O Explorer também permite administrar as janelas abertas, executar aplicações e organizar a utilização dos recursos disponíveis.
 A proposta é manter uma interface simples, organizada e integrada aos recursos nativos do sistema operacional.
+
 🔴 Runtime 7.7 — Novo SDK
 Uma das principais evoluções do LBF-OS64 BITS está na reformulação do Runtime e de seus componentes.
 O SDK foi desenvolvido para facilitar a criação de aplicações nativas, oferecendo componentes reutilizáveis que evitam que o desenvolvedor precise implementar toda a interface e o funcionamento básico de cada aplicação.
+
 A ideia é permitir que o programador concentre seus esforços na lógica do software, utilizando os componentes disponibilizados pelo Runtime.
 Objetivos do novo SDK
 •	Componentes reutilizáveis.
@@ -51,22 +60,24 @@ Objetivos do novo SDK
 •	Redução da complexidade de programação.
 •	Integração com os recursos do sistema.
 •	Desenvolvimento assistido por Inteligência Artificial.
+
 O objetivo é democratizar a criação de software dentro do LBF-OS64 BITS.
 Com os componentes do Runtime e o auxílio de uma IA, novos desenvolvedores poderão criar aplicações com muito mais facilidade e rapidez.
-⏱️ Timer Lab v1.3 — Diagnóstico de Temporização
-O Timer Lab é uma ferramenta nativa desenvolvida para analisar o comportamento do sistema de temporização do LBF-OS64 BITS.
+⏱️ Timer Lab v1.3 — Diagnóstico de Temporização O Timer Lab é uma ferramenta nativa desenvolvida para analisar o comportamento do sistema de temporização do LBF-OS64 BITS.
 Seu objetivo é verificar a frequência real do timer, acompanhar os intervalos entre interrupções, medir variações de temporização e testar a precisão das operações de espera do sistema.
-Funcionalidades
-Recurso	Descrição
-ATUALIZAR	Atualiza as informações e métricas
+FuncionalidadesRecurso	
+Descrição
+
+ATUALIZAR	Atualiza as informações e métricas 
 AUTO	Ativa ou desativa a atualização automática
-CALIBRAR	Executa a calibração do timer
-CICLO	Controla o modo de coleta contínua
+CALIBRAR Executa a calibração do timer CICLO	Controla o modo de coleta contínua
 ZERAR	Reinicia os contadores
 TESTE SLEEP	Executa testes de precisão do sys_sleep
 EXPORTAR	Exporta os resultados
 LIMPAR	Limpa o registro de eventos
+
 Métricas monitoradas
+
 •	Taxa real do timer em Hz.
 •	Período real das interrupções.
 •	Jitter e desvio em relação à média.
@@ -75,8 +86,9 @@ Métricas monitoradas
 •	Custo da instrumentação.
 •	Contadores de interrupções e chamadas.
 •	Frequência calibrada do TSC.
-Teste de precisão do sys_sleep
-O aplicativo também permite testar diferentes intervalos de espera:
+
+Teste de precisão do sys_sleep O aplicativo também permite testar diferentes intervalos de espera:
+
 •	1 ms
 •	5 ms
 •	10 ms
@@ -85,13 +97,18 @@ O aplicativo também permite testar diferentes intervalos de espera:
 •	50 ms
 •	100 ms
 •	200 ms
+
 Os resultados são apresentados individualmente, permitindo comparar o tempo solicitado com o comportamento observado.
+
 Importante: os valores apresentados são medições da sessão de teste e podem variar conforme o hardware e as condições de execução.
 O Timer Lab permite investigar o comportamento da temporização, identificar variações e acompanhar a evolução das correções realizadas no kernel.
 🎮 Runtime de Jogos
+
 O LBF-OS64 BITS possui seis jogos nativos desenvolvidos para exercitar os recursos gráficos, o teclado, a temporização, a memória, os arquivos e as chamadas de sistema.
 Todos utilizam uma arquitetura gráfica própria, com janelas independentes, painéis de informações, mecânicas específicas e armazenamento de recordes.
+
 Jogos disponíveis
+
 1. Arkanoid v2.0
 •	Oito fases.
 •	Blocos com diferentes resistências.
@@ -100,6 +117,7 @@ Jogos disponíveis
 •	Canhão laser.
 •	Sistema de combos.
 •	Recordes persistentes.
+
 2. Space Invaders v2.2
 •	Oito formações de inimigos.
 •	Quatro tipos de aliens.
@@ -107,6 +125,7 @@ Jogos disponíveis
 •	UFO com bônus.
 •	Power-ups.
 •	Recordes persistentes.
+
 3. Snake v2.0
 •	Oito mapas procedurais.
 •	Diferentes tipos de comida.
@@ -114,6 +133,7 @@ Jogos disponíveis
 •	Movimento interpolado.
 •	Animação da cobrinha.
 •	Recordes persistentes.
+
 4. Tetris v2.2
 •	Rotação SRS com Wall Kick.
 •	Próximas cinco peças.
@@ -122,6 +142,7 @@ Jogos disponíveis
 •	Hard Drop.
 •	DAS/ARR.
 •	Recordes persistentes.
+
 5. Bomberman v2.0
 •	Explosões em cadeia.
 •	Power-ups.
@@ -137,10 +158,14 @@ Jogos disponíveis
 •	Sistema de nitro.
 •	Quatro marchas.
 •	Controle de acelerador e freio.
+
 🔍 ScanDisk v3.5 — Diagnóstico de Disco
+
 O ScanDisk é uma ferramenta de diagnóstico desenvolvida para verificar a integridade do sistema de arquivos FAT32 e dos arquivos utilizados pelo Runtime_Banco.
 Funcionalidades
+
 Opção	Função
+
 INVENTÁRIO	Lista os arquivos e diretórios
 LEITURA	Testa a leitura dos arquivos
 BANCOS	Verifica bancos e estruturas das tabelas
@@ -149,9 +174,12 @@ DRIVER	Compara operações de leitura
 ESCRITA	Executa testes de gravação e leitura
 ESCANEAR TUDO	Executa a sequência completa de diagnósticos
 EXPORTAR	Gera relatório em arquivo TXT
+
 O diagnóstico apresenta resultados, alertas e falhas encontrados durante os testes.
 O ScanDisk realiza auditorias lógicas. A inspeção direta de estruturas da FAT em nível de cluster depende da implementação das futuras syscalls SYS_FATINFO e SYS_FATMAP.
+
 🧠 MemInfo v2.0 — Monitor de Memória
+
 O MemInfo permite acompanhar o comportamento da memória física administrada pelo PMM.
 Funcionalidades
 •	Memória física total.
@@ -166,9 +194,12 @@ Funcionalidades
 •	Registro de baseline.
 •	Exportação dos resultados.
 A ferramenta permite acompanhar o consumo de memória e observar o comportamento das aplicações durante a execução.
+
 🔌 UART Lab v2.1 — Monitor Serial
+
 Ferramenta nativa para comunicação e monitoramento de portas seriais UART.
 Funcionalidades
+
 •	Seleção da porta serial.
 •	Configuração de Baud Rate.
 •	Configuração do final de linha.
@@ -180,8 +211,11 @@ Funcionalidades
 •	Contadores de transmissão e recepção.
 •	Registro de comunicação.
 •	Limpeza do log.
+
 Permite utilizar o LBF-OS64 BITS para comunicação com dispositivos externos e testes de hardware.
+
 🗄️ Runtime_Banco — Sistema de Banco de Dados
+
 O Runtime_Banco possui ferramentas nativas para criação, gerenciamento, alteração, teste, backup e diagnóstico de bancos de dados.
 O conjunto é integrado ao Explorer através do BancoHub.elf.
 Aplicações disponíveis
@@ -194,40 +228,55 @@ Studio.elf — Criação e gerenciamento
 •	Configurar tipos de dados.
 •	Definir chaves primárias.
 •	Criar registros.
+
 Agenda.elf — Teste do banco
+
 Aplicação utilizada para testar a criação, gravação, leitura e utilização dos registros.
+
 Alter.elf — Alteração de tabelas
+
 •	Localizar tabelas existentes.
 •	Renomear campos.
 •	Alterar tipos.
 •	Redimensionar campos.
 •	Excluir campos.
 •	Adicionar novos campos.
+
 Backup.elf — Backup e restauração
 Permite criar cópias de segurança e restaurar bancos de dados.
 Recover.elf — Diagnóstico e recuperação
+
 Permite verificar a estrutura dos bancos, identificar inconsistências, conferir o número mágico das tabelas e executar diagnósticos.
+
 ⚙️ Arquitetura e correções do Kernel
+
 Durante o desenvolvimento das aplicações e ferramentas de diagnóstico, foram identificados problemas reais nas camadas inferiores do sistema.
+
 As correções foram incorporadas ao kernel e ao driver FAT32.
 Correção na passagem dos argumentos das syscalls
 Foi identificado um problema na leitura do quarto argumento durante o tratamento das chamadas de sistema.
 O mecanismo de chamada utilizava R10, enquanto o handler estava buscando o argumento na posição incorreta da pilha.
 A correção restabeleceu a passagem correta dos argumentos para operações como:
+
 •	SYS_FATREADAT.
 •	SYS_FATWRITEAT.
+
 Essa correção também beneficia futuras syscalls que utilizem quatro argumentos.
+
 Correção no driver FAT32
 Foi corrigido um problema em que uma leitura incompleta poderia retornar sucesso mesmo sem preencher todo o buffer solicitado.
 As melhorias incluem:
+
 •	Validação da quantidade efetivamente lida.
 •	Tratamento de fim prematuro da cadeia de clusters.
 •	Detecção de inconsistências.
 •	Liberação de memória nos caminhos de erro.
 •	Melhor controle das operações de gravação.
 •	Tratamento correto de arquivos vazios.
+
 📐 Arquitetura Gráfica e Desenvolvimento
 Durante a construção dos jogos e aplicações, foram estabelecidas regras importantes para o funcionamento do SDK gráfico.
+
 •	Dividir fundos grandes em faixas.
 •	Não desenhar sobre a janela inteira.
 •	Preservar a barra de título e os controles da janela.
@@ -235,18 +284,25 @@ Durante a construção dos jogos e aplicações, foram estabelecidas regras impo
 •	Respeitar a ordem de renderização e flush.
 •	Manter o movimento independente de variações na velocidade de processamento.
 •	Utilizar estados persistentes de teclado quando necessário.
+
 Essas regras ajudam a manter a consistência visual e o funcionamento das aplicações.
+
 🛠️ Ambiente de Desenvolvimento
+
 O projeto utiliza ferramentas tradicionais de desenvolvimento para gerar o kernel e as aplicações nativas.
 Ferramentas principais
+
 •	GCC.
 •	NASM.
 •	Linker ELF.
 •	C.
 •	Assembly x86-64.
 •	VirtualBox para testes e execução.
+
 As aplicações são desenvolvidas para a arquitetura e as interfaces próprias do LBF-OS64 BITS.
+
 🧪 Filosofia de Desenvolvimento
+
 O LBF-OS64 BITS segue uma filosofia na qual cada componente desenvolvido também serve para validar e melhorar o próprio sistema operacional.
 Os jogos exercitam os recursos gráficos, o teclado, o áudio, a temporização e o armazenamento.
 O ScanDisk verifica as operações do sistema de arquivos.
@@ -254,12 +310,16 @@ O MemInfo acompanha a memória física.
 O Timer Lab investiga o comportamento das interrupções e da temporização.
 O UART Lab permite testar a comunicação serial.
 O Runtime_Banco exercita a persistência e a integridade dos dados.
+
 Essa integração permite identificar problemas reais, compreender suas causas e aperfeiçoar a infraestrutura do sistema.
 Construir aplicações reais, testar os recursos, identificar problemas e evoluir cada camada do sistema.
 Essa é a proposta do LBF-OS64 BITS.
+
 🔮 Próximos passos
+
 O desenvolvimento continua com foco na evolução da arquitetura, estabilidade e expansão dos recursos.
 Entre as áreas de evolução estão:
+
 •	Continuidade da evolução do SDK Runtime.
 •	Expansão dos componentes gráficos.
 •	Melhorias no gerenciamento de memória.
@@ -268,9 +328,12 @@ Entre as áreas de evolução estão:
 •	Melhorias no suporte a dispositivos USB.
 •	Expansão do conjunto de aplicações nativas.
 •	Facilitar ainda mais a criação de software com auxílio de IA.
+
 🤝 Contribuição
+
 Contribuições, testes, sugestões e melhorias são bem-vindos!
 Você pode:
+
 •	Clonar o repositório.
 •	Testar o sistema operacional.
 •	Testar os jogos e aplicações.
@@ -279,7 +342,9 @@ Você pode:
 •	Desenvolver novas ferramentas.
 •	Criar novos softwares.
 •	Contribuir com documentação e correções.
+
 Se encontrar algum problema, abra uma Issue descrevendo o comportamento observado e, se possível, os passos para reproduzi-lo.
 ________________________________________
+
 <p align="center"> <strong>LBF-OS64 BITS</strong><br /> Sistema operacional construído do zero.<br /><br /> Kernel • Memory • FAT32 • Explorer • Runtime 7.7 • SDK • Games • Database • Diagnostics </p>
 Tecnologia aberta ao conhecimento, construída com transparência e desenvolvida para o futuro.
